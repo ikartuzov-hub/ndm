@@ -31,7 +31,7 @@ ph:["I don't speak Portuguese. Could you read this, please?","Are you all right?
 say:"🔊 Speak",
 preT:"🧰 Check your car — today, while it's calm",
 preP:"Tick what's already there. Without the form and the insurance papers, an accident gets much harder.",
-pre:["Insurance: policy or Green Card, and the 24/7 assistance number saved in your phone","Declaração Amigável form in the glovebox — two is better","Free <b>e-SEGURNET</b> app on your phone — the same form in digital, if both drivers are insured in Portugal","Vest in the cabin, not in the boot","Warning triangle","Filled-in sample form — printed and next to the blank one"],
+pre:["Insurance: policy or Green Card, and the 24/7 assistance number saved in your phone","Declaração Amigável form in the glovebox — two is better","Free e-SEGURNET app on your phone — the same form in digital, if both drivers are insured in Portugal","Vest in the cabin, not in the boot","Warning triangle","Filled-in sample form — printed and next to the blank one"],
 pdfGo:"⬇ Download the sample form (A4, PDF)",
 pdfBlank:"⬇ Blank form — backup (A4, PDF)",
 pdfBlankP:"The original is free from your insurer and has a self-copying sheet. The backup: print two copies, fill in identically, both drivers sign both.",
