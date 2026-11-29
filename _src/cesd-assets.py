@@ -192,6 +192,7 @@ def main():
     # иконки «на экран Домой» — знак Cd в синем ЕС (S занята SeedWave), подпись CESD
     sigma("cesd", "#1D4FA0", "#EAF0FA", "CESD", "/cesd/", "cd")
     og()
+    og_lite()
 
 
 def grid_figure(g3, m1):
@@ -277,6 +278,53 @@ def star(d, x, y, r, col):
         rr = r if i % 2 == 0 else r * 0.42
         pts.append((x + rr * math.cos(a), y + rr * math.sin(a)))
     d.polygon(pts, fill=col)
+
+
+def og_lite():
+    """Обложка /cesd/lite/ — «Две развилки» (29.11.2026), своя, не общая с /cesd/."""
+    def lora(sz):
+        f = ImageFont.truetype(G + "Lora-Variable.ttf", sz)
+        try:
+            f.set_variation_by_axes([700])
+        except Exception:
+            pass
+        return f
+    W, Hh = 1200, 630
+    im = Image.new("RGB", (W, Hh), BG); d = ImageDraw.Draw(im); X = 82
+    import cairosvg, io as _io
+    from sigma_assets import CD_PATHS
+    _svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><g fill="none" stroke="#1D4FA0" '
+            'stroke-width="7" stroke-linecap="round" stroke-linejoin="round">%s'
+            '<path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></g></svg>') % "".join('<path d="%s"/>' % x for x in CD_PATHS)
+    _m = Image.open(_io.BytesIO(cairosvg.svg2png(bytestring=_svg.encode(), output_width=50, output_height=50))).convert("RGBA")
+    im.paste(_m, (X - 6, 44), _m)
+    d.text((X + 48, 52), "Segurança Social · em resumo", font=lora(26), fill=INK)
+    d.text((X, 140), "C E S D   ·   1   E C R Ã", font=ImageFont.truetype(D + "DejaVuSansMono-Bold.ttf", 19), fill=ACC)
+    d.text((X, 176), "Cartão Europeu.", font=lora(60), fill=INK)
+    d.text((X, 250), "Duas perguntas.", font=lora(60), fill=INK)
+    pop = ImageFont.truetype(G + "Poppins-Regular.ttf", 28)
+    popb = ImageFont.truetype(G + "Poppins-Bold.ttf", 28)
+    # две развилки: deixou / recusou
+    y = 360
+    d.rounded_rectangle([X, y, X + 34, y + 34], radius=8, fill=(46, 125, 50))
+    d.text((X + 9, y - 1), "✓", font=ImageFont.truetype(D + "DejaVuSans-Bold.ttf", 26), fill=(255, 255, 255))
+    d.text((X + 50, y - 2), "Deixou?", font=popb, fill=INK); d.text((X + 172, y - 2), "Está feito, 2 min.", font=pop, fill=SOFT)
+    y = 412
+    d.rounded_rectangle([X, y, X + 34, y + 34], radius=8, fill=ACC)
+    d.text((X + 9, y - 1), "✗", font=ImageFont.truetype(D + "DejaVuSans-Bold.ttf", 26), fill=(255, 255, 255))
+    d.text((X + 50, y - 2), "Recusou?", font=popb, fill=INK); d.text((X + 194, y - 2), "É o título antigo.", font=pop, fill=SOFT)
+    d.text((X, 520), "ajuda.seedwave.pt/cesd/lite", font=ImageFont.truetype(D + "DejaVuSansMono-Bold.ttf", 22), fill=ACC)
+    cx0, cy0, cw, ch = 800, 200, 330, 208
+    d.rounded_rectangle([cx0, cy0, cx0 + cw, cy0 + ch], radius=22, fill=EU)
+    ox, oy, rad = cx0 + 92, cy0 + ch / 2, 58
+    for i in range(12):
+        a = i * math.pi / 6
+        star(d, ox + rad * math.cos(a), oy + rad * math.sin(a), 11, (255, 204, 0))
+    d.text((cx0 + 180, cy0 + 70), "CESD", font=ImageFont.truetype(D + "DejaVuSans-Bold.ttf", 44), fill=(255, 255, 255))
+    d.rounded_rectangle([cx0 + 182, cy0 + 132, cx0 + 300, cy0 + 144], radius=6, fill=(90, 120, 190))
+    d.rounded_rectangle([cx0 + 182, cy0 + 156, cx0 + 260, cy0 + 168], radius=6, fill=(90, 120, 190))
+    im.save("cesd/lite/og-image.png")
+    print("cesd lite og ok")
 
 
 if __name__ == "__main__":

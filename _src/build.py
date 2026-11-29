@@ -470,7 +470,7 @@ html = wrap(FONTS + lit, lang="pt",
             title="Cartão Europeu de Seguro de Doença em duas perguntas — nDm",
             desc=DESC_LIT, app="CESD", root="../../",
             ogtitle="Cartão Europeu de Saúde — duas perguntas",
-            og=SITE + "/cesd/og-image.png", url=SITE + "/cesd/lite/")
+            og=SITE + "/cesd/lite/og-image.png", url=SITE + "/cesd/lite/")
 html = (html.replace('href="../../icon.svg?v=1"', 'href="/cesd/icon.svg?v=2"')
             .replace('href="../../apple-touch-icon.png"', 'href="/cesd/icon-180.png?v=2"')
             .replace('href="../../manifest.webmanifest"', 'href="/cesd/manifest.webmanifest"'))
