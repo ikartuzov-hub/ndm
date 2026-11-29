@@ -31,7 +31,7 @@ ph:["Ich spreche kein Portugiesisch. Können Sie das bitte lesen?","Geht es Ihne
 say:"🔊 Vorlesen",
 preT:"🧰 Check dein Auto — heute, in Ruhe",
 preP:"Hak ab, was schon da ist. Ohne Formular und Versicherungspapiere wird ein Unfall viel schwieriger.",
-pre:["Versicherung: Police oder Grüne Karte, und die 24-h-Pannennummer im Handy gespeichert","Declaração Amigável im Handschuhfach — besser zwei","Weste im Innenraum, nicht im Kofferraum","Warndreieck","Ausgefülltes Musterformular — ausgedruckt, neben dem leeren"],
+pre:["Versicherung: Police oder Grüne Karte, und die 24-h-Pannennummer im Handy gespeichert","Declaração Amigável im Handschuhfach — besser zwei","Kostenlose App <b>e-SEGURNET</b> auf dem Handy — derselbe Bericht digital, wenn beide in Portugal versichert sind","Weste im Innenraum, nicht im Kofferraum","Warndreieck","Ausgefülltes Musterformular — ausgedruckt, neben dem leeren"],
 pdfGo:"⬇ Musterformular herunterladen (A4, PDF)",
 pdfBlank:"⬇ Leeres Formular — Reserve (A4, PDF)",
 pdfBlankP:"Das Original gibt es kostenlos bei der Versicherung, mit Durchschreibeblatt. Die Reserve: zwei Exemplare drucken, gleich ausfüllen, beide unterschreiben beide.",

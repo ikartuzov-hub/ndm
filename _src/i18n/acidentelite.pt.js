@@ -31,7 +31,7 @@ ph:["Não falo português. Pode ler isto, por favor?","Está tudo bem consigo? A
 say:"🔊 Ouvir",
 preT:"🧰 Confirma no carro — hoje, com calma",
 preP:"Marca o que já lá está. Sem declaração e sem seguro, na hora do acidente fica tudo mais difícil.",
-pre:["Seguro: apólice ou Carta Verde, e o número de assistência 24 h guardado no telemóvel","Declaração amigável no porta-luvas — melhor duas","Colete no habitáculo, não na mala","Triângulo de sinalização","Exemplo preenchido da declaração — impresso, junto à declaração"],
+pre:["Seguro: apólice ou Carta Verde, e o número de assistência 24 h guardado no telemóvel","Declaração amigável no porta-luvas — melhor duas","App gratuita <b>e-SEGURNET</b> no telemóvel — a mesma declaração em digital, se os dois tiverem seguro português","Colete no habitáculo, não na mala","Triângulo de sinalização","Exemplo preenchido da declaração — impresso, junto à declaração"],
 pdfGo:"⬇ Descarregar o exemplo (A4, PDF)",
 pdfBlank:"⬇ Declaração em branco — reserva (A4, PDF)",
 pdfBlankP:"A original é gratuita na sua seguradora e tem folha autocopiativa. A de reserva: imprimir dois exemplares, preencher iguais, os dois assinam os dois.",

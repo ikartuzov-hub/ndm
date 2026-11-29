@@ -31,7 +31,7 @@ ph:["No hablo portugués. ¿Puede leer esto, por favor?","¿Está usted bien? ¿
 say:"🔊 Escuchar",
 preT:"🧰 Revisa el coche — hoy, con calma",
 preP:"Marca lo que ya está. Sin parte y sin seguro, en un accidente todo se complica.",
-pre:["Seguro: póliza o Carta Verde, y el número de asistencia 24 h guardado en el móvil","Parte amistoso en la guantera — mejor dos","Chaleco en el habitáculo, no en el maletero","Triángulo de emergencia","Ejemplo de parte rellenado — impreso, junto al parte en blanco"],
+pre:["Seguro: póliza o Carta Verde, y el número de asistencia 24 h guardado en el móvil","Parte amistoso en la guantera — mejor dos","App gratuita <b>e-SEGURNET</b> en el móvil — el mismo parte en digital, si los dos tienen seguro portugués","Chaleco en el habitáculo, no en el maletero","Triángulo de emergencia","Ejemplo de parte rellenado — impreso, junto al parte en blanco"],
 pdfGo:"⬇ Descargar el ejemplo (A4, PDF)",
 pdfBlank:"⬇ Parte en blanco — reserva (A4, PDF)",
 pdfBlankP:"El original es gratis en tu aseguradora y tiene hoja autocopiativa. El de reserva: imprime dos ejemplares, rellénalos iguales, los dos firman los dos.",
