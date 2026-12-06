@@ -126,7 +126,8 @@ footer a{text-decoration:underline;text-decoration-color:var(--accent);text-unde
 .city .card div{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px dashed var(--line)}
 .city .card div:last-of-type{border:0}
 .city .card span{color:var(--ink-soft)}
-.city .card b{white-space:nowrap}
+.city .card b{text-align:right}
+.city .card b.nw{white-space:nowrap}
 .city .card a.tel{display:block;text-align:center;background:var(--accent);color:#fff;border-radius:12px;padding:10px;font-weight:600;text-decoration:none;margin:8px 0 0}
 :root[data-theme="dark"] .city .card a.tel{color:#2A1206}
 .city small{display:block;color:var(--ink-soft);font-size:13px;margin-top:6px}
@@ -237,7 +238,7 @@ function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
 function fullPath(){return (lang==='pt'?'/clic/':'/clic/'+lang+'/')+(theme==='dark'?'?theme=dark':'');}
 function cityHtml(){var t=L[lang],c=CITY[city];
   return '<div class="city" data-stop="1"><div class="seg">'+Object.keys(CITY).map(function(k){return '<button type="button" data-c="'+k+'"'+(k===city?' class="on"':'')+'>'+t.city[k]+'</button>';}).join('')+'</div>'
-   +'<div class="card">'+c.tel.map(function(x){return '<div><span>'+esc(x[0])+'</span><b>'+x[2]+'</b></div>';}).join('')
+   +'<div class="card">'+c.tel.map(function(x){return '<div><span>'+esc(x[0])+'</span><b class="nw">'+x[2]+'</b></div>';}).join('')
    +'<div><span>'+t.cPrice+'</span><b>'+t[c.p]+'</b></div>'
    +'<a class="tel" href="tel:'+c.tel[0][1]+'">'+t.cCall+' '+c.tel[0][2]+'</a></div><small>'+t.cNote+' '+t.cityHint+'</small></div>';}
 function paint(){
