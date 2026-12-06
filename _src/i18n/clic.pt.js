@@ -1,4 +1,4 @@
-L.pt = {code:"PT",name:"Português",
+L.pt = {zeP:"A D. Rosa saiu com o cão e a porta fez «clic» — veja o que o Zé faz a seguir. Toque em 🔊 para ligar o som. Animação criada com IA.",code:"PT",name:"Português",
 mt:"Fiquei fechado fora de casa sem chave nem telemóvel: o que fazer em Portugal — Clic! — nDm",
 md:"A porta fechou-se e a chave e o telemóvel ficaram lá dentro? A quem ligar de um telemóvel emprestado, quem abre portas no Funchal, em Lisboa e no Porto e quanto custa, o que diz a lei sobre arrendamento e fechaduras, o que cobre o seguro de casa. E 5 minutos de prevenção.",
 tag:"Situações de emergência · versão completa",

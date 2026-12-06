@@ -1,4 +1,4 @@
-L.de = {code:"DE",name:"Deutsch",
+L.de = {zeP:"Dona Rosa geht mit dem Hund hinaus, die Tür macht «clic» — sehen Sie, was Zé tut. Tippen Sie auf 🔊 für Ton. Animation mit KI erstellt.",code:"DE",name:"Deutsch",
 mt:"Ausgesperrt ohne Schlüssel und Handy: was tun in Portugal — Clic! — nDm",
 md:"Tür zugefallen, Schlüssel und Handy drinnen? Wen Sie von einem geliehenen Handy anrufen, wer in Funchal, Lissabon und Porto Türen öffnet und was es kostet, was das Gesetz zu Miete und Schlössern sagt, was die Hausratversicherung abdeckt. Dazu 5 Minuten Vorsorge.",
 tag:"Notfälle · Vollversion",

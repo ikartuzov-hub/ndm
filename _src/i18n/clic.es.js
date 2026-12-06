@@ -1,4 +1,4 @@
-L.es = {code:"ES",name:"Español",
+L.es = {zeP:"Doña Rosa salió con el perro y la puerta hizo «clic»: mira lo que hace Zé. Toca 🔊 para activar el sonido. Animación creada con IA.",code:"ES",name:"Español",
 mt:"Me quedé fuera de casa sin llaves ni móvil: qué hacer en Portugal — Clic! — nDm",
 md:"¿Se cerró la puerta con las llaves y el móvil dentro? A quién llamar desde un móvil prestado, quién abre puertas en Funchal, Lisboa y Oporto y cuánto cuesta, qué dice la ley sobre alquiler y cerraduras, qué cubre el seguro de hogar. Y 5 minutos de prevención.",
 tag:"Emergencias · versión completa",

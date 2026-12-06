@@ -1,4 +1,4 @@
-L.en = {code:"EN",name:"English",
+L.en = {zeP:"Dona Rosa stepped out with her dog and the door went «clic» — see what Zé does next. Tap 🔊 for sound. Animation created with AI.",code:"EN",name:"English",
 mt:"Locked out with your keys and phone inside: what to do in Portugal — Clic! — nDm",
 md:"Locked out with no keys and no phone? Who to call from a borrowed phone, who opens doors in Funchal, Lisbon and Porto and what it costs, what the law says about renting and locks, what home insurance covers. Plus 5 minutes of prevention.",
 tag:"Emergencies · full version",

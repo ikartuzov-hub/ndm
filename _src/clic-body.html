@@ -48,6 +48,9 @@ h1{font-size:28px;margin:0 0 6px}
 .fin{display:none;background:var(--ok-soft);border:2px solid var(--ok);border-radius:18px;padding:14px 16px;margin:10px 0;font-size:16px}
 .fin.on{display:block}
 .fin b{color:var(--ok)}
+.ze{background:var(--card);border:1px solid var(--line);border-radius:22px;margin:18px 0 8px;padding:12px 12px 10px}
+.ze video{display:block;width:100%;aspect-ratio:1/1;border-radius:14px;background:#FAF6F1}
+.ze p{margin:8px 4px 0;font-size:14px;color:var(--ink-soft)}
 .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:16px 0 0}
 .box h2{font-size:19px;margin:0 0 4px}
 .box p{margin:0;font-size:15.5px;color:var(--ink-soft)}
@@ -178,6 +181,11 @@ details p{margin:8px 0 0}
   <p class="lead"><span data-t="lead"></span> <a id="toLite" class="tf" href="/clic/lite/" data-t="toLite"></a></p>
   <nav class="toc" id="toc"></nav>
 </header>
+
+<div class="ze" id="ze" hidden>
+  <video id="zeV" controls playsinline muted loop preload="metadata"></video>
+  <p data-t="zeP"></p>
+</div>
 <div id="secs"></div>
 <section class="sec" id="frases"><h2><i>🗣</i><span data-t="frT"></span></h2><p data-t="frP"></p><div class="phl" id="phl"></div></section>
 <section class="sec" id="perguntas"><h2><i>❓</i><span data-t="faqT"></span></h2><div id="faq"></div></section>
@@ -225,6 +233,11 @@ function langPath(Lg){var p=location.pathname.split('/').filter(Boolean);
   if(p.length&&ORDER.indexOf(p[p.length-1])>=0)p.pop();
   if(Lg!=='pt')p.push(Lg);
   return '/'+(p.length?p.join('/')+'/':'');}
+/* мультик с Зé (эпизод 08): свой на каждом из 5 языков; играет без звука, когда виден */
+function zeSrc(){var box=document.getElementById('ze');box.hidden=false;var v=document.getElementById('zeV');
+  if(v.getAttribute('data-k')===lang)return;v.setAttribute('data-k',lang);
+  v.poster='/clic/video/ze_'+lang+'.jpg';v.src='/clic/video/ze_'+lang+'.mp4';}
+if('IntersectionObserver' in window){var zv=document.getElementById('zeV');new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){zv.play().catch(function(){});}else zv.pause();});},{threshold:.5}).observe(zv);}
 function applyTheme(){document.documentElement.setAttribute('data-theme',theme==='dark'?'dark':'light');document.getElementById('themeBtn').textContent=theme==='dark'?'☾':'☀';}
 function mset(sel,v){var e=document.querySelector(sel);if(e&&v)e.setAttribute('content',v);}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
@@ -246,7 +259,7 @@ function apply(){
   document.getElementById('toLite').href=(lang==='pt'?'/clic/lite/':'/clic/lite/'+lang+'/')+(theme==='dark'?'?theme=dark':'');
   document.getElementById('sibLink').href=(lang==='pt'?'/acidente/':'/acidente/'+lang+'/')+'?utm_source=clic&utm_medium=bridge';
   document.getElementById('bigSay').textContent=t.say;
-  lsSet('ndm-lang',lang);
+  lsSet('ndm-lang',lang);zeSrc();
   if(t.mt){document.title=t.mt;mset('meta[property="og:title"]',t.mt);}
   if(t.md){mset('meta[name="description"]',t.md);mset('meta[property="og:description"]',t.md);}
 }
