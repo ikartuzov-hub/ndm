@@ -278,5 +278,6 @@ document.getElementById('share').onclick=function(){var t=L[lang];var u=location
   else{try{navigator.clipboard.writeText(t.shareText+' '+u);}catch(e){}this.textContent=t.copied;var b=this;setTimeout(function(){b.textContent=t.share;},1600);}};
 document.getElementById('yr').textContent=new Date().getFullYear();
 applyTheme();paintMenu();apply();
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('/clic/sw.js',{scope:'/clic/'}).catch(function(){});}
 })();
 </script>

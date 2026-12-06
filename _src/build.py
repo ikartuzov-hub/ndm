@@ -591,6 +591,32 @@ write("acidente/lite/index.html", html)
 PAGES.append(SITE + "/acidente/lite/")
 print("built: acidente/lite/index.html")
 
+# ---------- /clic/ — SOS · Clic!: дверь захлопнулась, ключ и телефон внутри (06.12.2026) ----------
+# Серия SOS (экстренные гиды). Устроена как /acidente/: движок и стили в теле, тексты в _src/i18n/clic.*.js.
+# Кто открывает двери в Фуншале, Лиссабоне и Порту и почём — по таблицам мэрий (сверено 06.12.2026).
+import os as _os; _os.makedirs("clic/lite", exist_ok=True)
+subprocess_run([__import__("sys").executable, "_src/clic-assets.py"], check=True)
+for _slug, _body, _pre, _app, _title, _desc, _ogt, _root in [
+    ("clic/", "_src/clic-body.html", "clic", "SOS Clic!",
+     "Fiquei fechado fora de casa sem chave nem telemóvel: o que fazer em Portugal — SOS · Clic! — nDm",
+     "A porta fechou-se com a chave e o telemóvel lá dentro? Quem abre portas no Funchal, em Lisboa e no Porto e quanto custa, arrendamento e fechaduras, seguro de casa, frases para mostrar e cartões para a carteira.",
+     "A porta fechou-se e a chave ficou lá dentro? Sem pânico", "../"),
+    ("clic/lite/", "_src/clic-lite-body.html", "cliclite", "SOS Clic! Lite",
+     "A porta fechou-se com a chave e o telemóvel lá dentro — 4 passos (Lite) — SOS · Clic! — nDm",
+     "4 passos no telemóvel de um vizinho: perigo → 112, chave suplente, quem abre na sua cidade e quanto custa, serralheiro. E 5 minutos de prevenção.",
+     "Fechado fora de casa? 4 passos no telemóvel", "../../")]:
+    _src = read(_body).replace("{{I18N}}", "\n".join(
+        read("_src/i18n/%s.%s.js" % (_pre, L)).strip()
+        for L in LANG_ORDER if os.path.exists("_src/i18n/%s.%s.js" % (_pre, L))))
+    html = wrap(FONTS + _src, lang="pt", title=_title, desc=_desc, app=_app, root=_root,
+                ogtitle=_ogt, og=SITE + "/clic/og-image.png", url=SITE + "/" + _slug)
+    html = (html.replace('href="%sicon.svg?v=1"' % _root, 'href="/%sicon.svg?v=1"' % _slug)
+                .replace('href="%sapple-touch-icon.png"' % _root, 'href="/%sicon-180.png"' % _slug)
+                .replace('href="%smanifest.webmanifest"' % _root, 'href="/%smanifest.webmanifest"' % _slug))
+    write(_slug + "index.html", html)
+    PAGES.append(SITE + "/" + _slug)
+    print("built: " + _slug + "index.html")
+
 # ---------- /participar/ — «Заявить о себе 😉»: воронка nDm → SeedWave -------------
 # Форма → Make (webhook 3965164, сценарий 8141929) → Telegram Игорю + Notion «🙋 Заявить о себе».
 subprocess_run([__import__("sys").executable, "_src/participar-assets.py"], check=True)
