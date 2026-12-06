@@ -28,7 +28,7 @@ DATE = datetime.date.today().isoformat()
 
 # страница → (её путь, нужен ли JSON-LD статьи)
 PAGES = ["", "tap/", "cartao/", "subsidio/", "subsidio/dinheiro/", "subsidio/rejeitado/",
-         "subsidio/familia/", "lei-23-2026/", "magnolia/", "trilhos/", "cesd/", "cesd/lite/", "aima/", "cmd/", "renda/", "acidente/", "acidente/lite/", "clic/", "clic/lite/", "participar/"]
+         "subsidio/familia/", "lei-23-2026/", "magnolia/", "trilhos/", "cesd/", "cesd/lite/", "aima/", "cmd/", "renda/", "acidente/", "acidente/lite/", "clic/", "clic/lite/", "sos/", "participar/"]
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):

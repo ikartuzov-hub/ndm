@@ -64,6 +64,8 @@ h1{font-size:28px;margin:0 0 6px}
 .jump a{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.25;min-height:58px}
 .jump a i{font-style:normal;font-size:22px;flex:none}
 .jump a:active{border-color:var(--accent)}
+.box.sib{background:var(--accent-soft);border-color:var(--accent)}
+.sosall{display:block;text-align:center;margin:8px 0 0;color:var(--accent);font-weight:600;font-size:15px;text-underline-offset:3px}
 .box.car{background:#E3EEFA;border-color:#C9DBF2}.box.car h2{color:#2F6DB5}
 :root[data-theme="dark"] .box.car{background:#18263A;border-color:#2A3D57}:root[data-theme="dark"] .box.car h2{color:#7FB0EC}
 .box.car .go.soft{color:#2F6DB5;border-color:#2F6DB5}:root[data-theme="dark"] .box.car .go.soft{color:#7FB0EC;border-color:#7FB0EC}
@@ -107,7 +109,7 @@ footer a{text-decoration:underline;text-decoration-color:var(--accent);text-unde
 @media(prefers-reduced-motion:reduce){.prog .bar i,.step,#sheet{transition:none}}
 </style>
 
-<a class="brandmark" href="https://ajuda.seedwave.pt/" aria-label="nDm"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 16 L80 68 L20 68 Z"/><path d="M50 36 L50 50"/><path d="M50 59 L50 59"/><path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></svg><b>nDm</b><small>LITE</small></a>
+<a class="brandmark" href="/sos/" aria-label="SOS · Acidente"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 16 L80 68 L20 68 Z"/><path d="M50 36 L50 50"/><path d="M50 59 L50 59"/><path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></svg><b>SOS · Acidente</b><small>LITE</small></a>
 <div class="topctrl"><button class="rb" id="langBtn" type="button" aria-label="Idioma">PT</button><button class="rb" id="themeBtn" type="button" aria-label="Tema">☀</button></div>
 <div id="langmenu"></div>
 
@@ -147,6 +149,13 @@ footer a{text-decoration:underline;text-decoration-color:var(--accent);text-unde
   <h2 data-t="carT"></h2>
   <p data-t="car"></p>
   <a class="go soft" id="carLink" href="https://seedwave.pt/carro/" data-t="carGo"></a>
+</div>
+
+<div class="box sib">
+  <h2 data-t="clT"></h2>
+  <p data-t="clP"></p>
+  <a class="go soft" id="clicLink" href="/clic/lite/" data-t="clGo"></a>
+  <a class="sosall" id="sosLink" href="/sos/" data-t="sosAll"></a>
 </div>
 
 <div class="box">
@@ -237,6 +246,8 @@ function apply(){
   document.getElementById('hubLink').href='https://seedwave.pt/hub/?lang='+lang+'&theme='+theme;
   document.getElementById('fullLink').href=fullPath();
   document.getElementById('carLink').href='https://seedwave.pt/carro/?lang='+lang+'&theme='+theme+'&utm_source=ndm&utm_medium=acidente-lite';
+  document.getElementById('clicLink').href=(lang==='pt'?'/clic/lite/':'/clic/lite/'+lang+'/')+'?utm_source=acidente&utm_medium=bridge';
+  document.getElementById('sosLink').href=(lang==='pt'?'/sos/':'/sos/'+lang+'/')+(theme==='dark'?'?theme=dark':'');
   document.getElementById('topFull').href=fullPath();
   document.getElementById('bigSay').textContent=t.say;
   lsSet('ndm-lang',lang);

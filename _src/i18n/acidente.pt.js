@@ -105,6 +105,7 @@ memoP:"Uma página: os cinco passos e as frases principais. E um exemplo da decl
 memoGo:"Imprimir a folha",
 memoH:"Acidente em Portugal — a folha do porta-luvas",
 m1:"Frases (mostre à outra pessoa):",
+clT:"A porta fechou-se com a chave lá dentro?",clP:"Outro guia da série SOS: quem abre portas no Funchal, em Lisboa e no Porto e quanto custa.",clGo:"Abrir SOS · Clic!",sosAll:"Todos os guias SOS →",
 carT:"Tem carro?",
 car:"Inspeção, IUC, seguro, revisão — o «Tenho carro!» avisa com antecedência. Não deixe a apólice caducar.",
 carGo:"Tenho carro! — o lembrete do condutor",

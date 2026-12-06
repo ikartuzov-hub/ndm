@@ -106,6 +106,7 @@ memoP:"One page: the five steps and the key phrases in Portuguese. Plus a sample
 memoGo:"Print the sheet",
 memoH:"Car accident in Portugal — glovebox sheet",
 m1:"Phrases (show them to the other person):",
+clT:"Locked out with the key inside?",clP:"Another SOS guide: who opens doors in Funchal, Lisbon and Porto and what it costs.",clGo:"Open SOS · Clic!",sosAll:"All SOS guides →",
 carT:"Do you have a car?",
 car:"Inspection, IUC road tax, insurance, servicing — «Tenho carro!» reminds you in advance. Don't let your policy lapse.",
 carGo:"Tenho carro! — reminders for drivers",

@@ -106,6 +106,7 @@ memoP:"Eine Seite: die fünf Schritte und die wichtigsten Sätze auf Portugiesis
 memoGo:"Blatt ausdrucken",
 memoH:"Unfall in Portugal — Blatt fürs Handschuhfach",
 m1:"Sätze (der anderen Person zeigen):",
+clT:"Tür zugefallen, Schlüssel drinnen?",clP:"Ein weiterer SOS-Leitfaden: wer in Funchal, Lissabon und Porto Türen öffnet und was es kostet.",clGo:"SOS · Clic! öffnen",sosAll:"Alle SOS-Leitfäden →",
 carT:"Sie haben ein Auto?",
 car:"TÜV (Inspeção), Kfz-Steuer IUC, Versicherung, Wartung — «Tenho carro!» erinnert rechtzeitig. Lassen Sie die Police nicht auslaufen.",
 carGo:"Tenho carro! — Erinnerungen für Autofahrer",

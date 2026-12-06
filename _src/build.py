@@ -596,6 +596,7 @@ print("built: acidente/lite/index.html")
 # Кто открывает двери в Фуншале, Лиссабоне и Порту и почём — по таблицам мэрий (сверено 06.12.2026).
 import os as _os; _os.makedirs("clic/lite", exist_ok=True)
 subprocess_run([__import__("sys").executable, "_src/clic-assets.py"], check=True)
+subprocess_run([__import__("sys").executable, "_src/clic-pdf.py"], check=True)
 for _slug, _body, _pre, _app, _title, _desc, _ogt, _root in [
     ("clic/", "_src/clic-body.html", "clic", "SOS Clic!",
      "Fiquei fechado fora de casa sem chave nem telemóvel: o que fazer em Portugal — SOS · Clic! — nDm",
@@ -616,6 +617,24 @@ for _slug, _body, _pre, _app, _title, _desc, _ogt, _root in [
     write(_slug + "index.html", html)
     PAGES.append(SITE + "/" + _slug)
     print("built: " + _slug + "index.html")
+
+# ---------- /sos/ — витрина серии SOS: экстренные гиды (ДТП + Clic!), 06.12.2026 ----------
+# Один экран: 112, карточки гидов (Лайт крупно, полная ссылкой), «дальше в серии», мост на корень ajuda.
+_os.makedirs("sos", exist_ok=True)
+subprocess_run([__import__("sys").executable, "_src/sos-assets.py"], check=True)
+_src = read("_src/sos-body.html").replace("{{I18N}}", "\n".join(
+    read("_src/i18n/sos.%s.js" % L).strip() for L in LANG_ORDER if os.path.exists("_src/i18n/sos.%s.js" % L)))
+html = wrap(FONTS + _src, lang="pt",
+            title="SOS — guias de emergência em Portugal: acidente de carro, porta fechada com a chave lá dentro — nDm",
+            desc="Guias gratuitos para o momento difícil, em 5 línguas: acidente de carro e porta fechada com a chave e o telemóvel lá dentro. O que fazer primeiro, para quem ligar, frases para mostrar.",
+            app="SOS", root="../", ogtitle="SOS — quando algo corre mal em Portugal",
+            og=SITE + "/sos/og-image.png", url=SITE + "/sos/")
+html = (html.replace('href="../icon.svg?v=1"', 'href="/sos/icon.svg?v=1"')
+            .replace('href="../apple-touch-icon.png"', 'href="/sos/icon-180.png"')
+            .replace('href="../manifest.webmanifest"', 'href="/sos/manifest.webmanifest"'))
+write("sos/index.html", html)
+PAGES.append(SITE + "/sos/")
+print("built: sos/index.html")
 
 # ---------- /participar/ — «Заявить о себе 😉»: воронка nDm → SeedWave -------------
 # Форма → Make (webhook 3965164, сценарий 8141929) → Telegram Игорю + Notion «🙋 Заявить о себе».

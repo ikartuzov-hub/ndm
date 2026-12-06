@@ -106,6 +106,7 @@ memoP:"Una página: los cinco pasos y las frases clave en portugués. Y un ejemp
 memoGo:"Imprimir la hoja",
 memoH:"Accidente en Portugal: hoja para la guantera",
 m1:"Frases (enséñalas a la otra persona):",
+clT:"¿Se te cerró la puerta con la llave dentro?",clP:"Otra guía de la serie SOS: quién abre puertas en Funchal, Lisboa y Oporto y cuánto cuesta.",clGo:"Abrir SOS · Clic!",sosAll:"Todas las guías SOS →",
 carT:"¿Tienes coche?",
 car:"ITV, impuesto IUC, seguro, revisión: «Tenho carro!» te avisa con tiempo. Que no te caduque la póliza.",
 carGo:"Tenho carro! — recordatorios para conductores",

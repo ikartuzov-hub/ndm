@@ -166,7 +166,7 @@ details p{margin:8px 0 0}
 @media print{.cards .kc+.kc{display:block}body *{visibility:hidden}.cards,.cards *{visibility:visible}.cards{position:absolute;left:0;top:0;width:100%;grid-template-columns:1fr 1fr}.kc{break-inside:avoid}}
 </style>
 
-<a class="brandmark" href="https://ajuda.seedwave.pt/" aria-label="SOS · Clic!"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 16 L80 68 L20 68 Z"/><path d="M50 36 L50 50"/><path d="M50 59 L50 59"/><path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></svg><b>SOS · Clic!</b></a>
+<a class="brandmark" href="/sos/" aria-label="SOS · Clic!"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 16 L80 68 L20 68 Z"/><path d="M50 36 L50 50"/><path d="M50 59 L50 59"/><path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></svg><b>SOS · Clic!</b></a>
 <div class="topctrl"><button class="rb" id="langBtn" type="button" aria-label="Idioma">PT</button><button class="rb" id="themeBtn" type="button" aria-label="Tema">☀</button></div>
 <div id="langmenu"></div>
 
@@ -259,7 +259,7 @@ m.onclick=function(e){var b=e.target.closest('button');if(!b)return;var k=b.getA
   lang=k;m.classList.remove('on');paintMenu();apply();};
 document.addEventListener('click',function(){m.classList.remove('on');});
 document.getElementById('themeBtn').onclick=function(){theme=theme==='dark'?'light':'dark';lsSet('ndm-theme',theme);applyTheme();apply();};
-document.getElementById('secs').addEventListener('click',function(e){if(e.target.closest('#printBtn')){tr('clic_print');try{window.print();}catch(x){}}});
+document.getElementById('secs').addEventListener('click',function(e){if(e.target.closest('#pdfBtn')){tr('clic_pdf',{lang:lang});}});
 var big=document.getElementById('big'),cur=0;
 function show(k){cur=(k+PH.length)%PH.length;document.getElementById('bigPt').textContent=PH[cur].pt;document.getElementById('bigTr').textContent=L[lang].ph[cur];document.getElementById('bigN').textContent=(cur+1)+' / '+PH.length;}
 function openBig(k){show(k);big.classList.add('on');document.body.style.overflow='hidden';tr('clic_phrase',{n:k+1});}

@@ -1,0 +1,158 @@
+<style>
+:root{color-scheme:light;--bg:#FAF6F1;--ink:#1A1512;--ink-soft:#5E5248;--line:#E6D9CC;--accent:#B4410F;--accent-soft:#FBE6DA;--card:#fff}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12110F;--ink:#F2EAE2;--ink-soft:#BBAE9F;--line:#38302A;--accent:#FF8A4C;--accent-soft:#3A2216;--card:#1C1915}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "IBM Plex Sans",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 110px}
+h1,h2,h3{font-family:Bitter,Georgia,serif;font-weight:600;line-height:1.2;margin:0}
+body:before{content:"";position:fixed;top:0;left:0;right:0;height:60px;background:var(--bg);z-index:5}
+.brandmark{position:fixed;top:12px;left:16px;height:40px;z-index:6;display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.brandmark b{font:700 19px/1 Bitter,Georgia,serif}
+.topctrl{position:fixed;top:12px;right:14px;z-index:7;display:flex;gap:8px}
+.rb{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink-soft);font:500 12px/1 "IBM Plex Sans",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center}
+#langmenu{position:fixed;top:56px;right:14px;z-index:8;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;display:none;min-width:170px}
+#langmenu.on{display:block}
+#langmenu button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px 12px;border-radius:8px;color:var(--ink);font:400 15px "IBM Plex Sans",sans-serif;cursor:pointer}
+#langmenu button.cur{color:var(--accent);font-weight:600}
+header{padding:68px 0 0}
+.tag{display:inline-block;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:12.5px;color:var(--ink-soft);margin-bottom:10px}
+h1{font-size:28px;margin:0 0 6px}
+.lead{color:var(--ink-soft);font-size:16px;margin:0 0 14px}
+.call{display:flex;align-items:center;gap:12px;background:var(--accent);color:#fff;border-radius:18px;padding:14px 16px;text-decoration:none;margin:0 0 6px}
+:root[data-theme="dark"] .call{color:#2A1206}
+.call b{font:800 34px/1 Bitter,Georgia,serif}
+.call span{font-size:15px;line-height:1.3}
+.callnote{font-size:13.5px;color:var(--ink-soft);margin:0 0 6px}
+.g{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px 16px 16px;margin:14px 0 0}
+.g .hd{display:flex;gap:12px;align-items:center;margin:0 0 6px}
+.g .hd i{font-style:normal;font-size:32px;flex:none;width:52px;height:52px;border-radius:14px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
+.g .hd small{display:block;font:600 12px "IBM Plex Mono",monospace;color:var(--accent);letter-spacing:.04em;margin-bottom:2px}
+.g h2{font-size:20px}
+.g p{margin:0 0 4px;font-size:15.5px;color:var(--ink-soft)}
+.go{display:block;text-align:center;background:var(--accent);color:#fff;border-radius:14px;padding:14px;font-weight:600;text-decoration:none;margin:10px 0 0;font-size:16.5px;border:0;width:100%;font-family:inherit;cursor:pointer}
+:root[data-theme="dark"] .go{color:#2A1206}
+.go.soft{background:var(--card);color:var(--accent);border:1.5px solid var(--accent)}
+.full{display:block;text-align:center;margin:8px 0 0;color:var(--accent);font-weight:600;font-size:15px;text-underline-offset:3px}
+.next{margin:18px 0 0;padding:14px 16px;border:1.5px dashed var(--line);border-radius:18px}
+.next h3{font-size:17px;margin:0 0 6px}
+.next ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.next li{font-size:14.5px;color:var(--ink-soft);display:flex;gap:6px;align-items:center}
+.next li i{font-style:normal}
+.tip{margin:14px 0 0;font-size:14.5px;color:var(--ink-soft);background:var(--accent-soft);border-radius:14px;padding:10px 14px}
+.hub{margin:16px 0 0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.hub h2{font-size:18px;margin:0 0 4px}.hub p{margin:0;font-size:15px;color:var(--ink-soft)}
+.foot2{margin:20px 0 0;font-size:13.5px;color:var(--ink-soft);text-align:center}
+footer{margin-top:18px;padding-bottom:12px;text-align:center;font-size:15px;color:var(--ink-soft)}
+footer a{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px;display:inline-block;padding:8px 4px;color:var(--ink-soft)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--bg);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.dock div{max-width:560px;margin:0 auto;display:grid;grid-template-columns:1fr 2.2fr;gap:8px}
+.dock a,.dock button{display:flex;align-items:center;justify-content:center;gap:6px;border-radius:14px;padding:13px 8px;font:600 16px "IBM Plex Sans",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.dock a{background:var(--card);color:var(--accent);border:2px solid var(--accent)}
+.dock button{background:var(--accent);color:#fff}
+:root[data-theme="dark"] .dock button{color:#2A1206}
+</style>
+
+<a class="brandmark" href="/sos/" aria-label="SOS"><svg width="30" height="30" viewBox="0 0 100 100" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 16 L80 68 L20 68 Z"/><path d="M50 36 L50 50"/><path d="M50 59 L50 59"/><path d="M20 86 Q30 80 40 86 Q50 92 60 86 Q70 80 80 86"/></svg><b>SOS</b></a>
+<div class="topctrl"><button class="rb" id="langBtn" type="button" aria-label="Idioma">PT</button><button class="rb" id="themeBtn" type="button" aria-label="Tema">☀</button></div>
+<div id="langmenu"></div>
+
+<div class="wrap">
+<header>
+  <span class="tag" data-t="tag"></span>
+  <h1 data-t="h1"></h1>
+  <p class="lead" data-t="lead"></p>
+  <a class="call" href="tel:112" id="call112"><b>112</b><span data-t="call"></span></a>
+  <p class="callnote" data-t="callNote"></p>
+</header>
+
+<section class="g" id="g-acidente">
+  <div class="hd"><i>🚗</i><div><small>SOS · Acidente</small><h2 data-t="aT"></h2></div></div>
+  <p data-t="aP"></p>
+  <a class="go" data-g="acidente" data-v="lite" href="/acidente/lite/" data-t="aGo"></a>
+  <a class="full" data-g="acidente" data-v="full" href="/acidente/" data-t="fullGo"></a>
+</section>
+
+<section class="g" id="g-clic">
+  <div class="hd"><i>🚪</i><div><small>SOS · Clic!</small><h2 data-t="cT"></h2></div></div>
+  <p data-t="cP"></p>
+  <a class="go" data-g="clic" data-v="lite" href="/clic/lite/" data-t="cGo"></a>
+  <a class="full" data-g="clic" data-v="full" href="/clic/" data-t="fullGo"></a>
+</section>
+
+<div class="next">
+  <h3 data-t="nextT"></h3>
+  <ul id="nextL"></ul>
+</div>
+
+<p class="tip" data-t="tip"></p>
+
+<div class="hub">
+  <h2 data-t="hubT"></h2>
+  <p data-t="hubP"></p>
+  <a class="go soft" id="ajudaLink" href="/" data-t="hubGo"></a>
+</div>
+
+<button class="go" type="button" id="share" data-t="share"></button>
+<p class="foot2" data-t="foot2"></p>
+<footer>© <span id="yr"></span> <a href="https://seedwave.pt/hub/" id="hubLink">SeedWave</a> · <a data-mad href="https://seedwave.pt/madeira/?lang=pt&amp;utm_source=ndm&amp;utm_medium=footer&amp;utm_content=sos">Madeira</a> · <a href="https://www.linkedin.com/in/igor-kartuzov/">Igor Kartuzov</a></footer>
+</div>
+
+<nav class="dock"><div><a href="tel:112">📞 112</a><button type="button" id="share2" data-t="share"></button></div></nav>
+
+<script>
+const L = {};
+{{I18N}}
+</script>
+<script>
+(function(){
+var ORDER=['pt','en','ru','es','de'];
+var NEXT=['📕','📵','💧','🩺'];
+var qs=new URLSearchParams(location.search);
+function ls(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function lsSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+var lang=(window.NDM_LANG&&L[window.NDM_LANG])?window.NDM_LANG
+        :(qs.get('lang')||ls('ndm-lang')||(navigator.language||'pt').slice(0,2).toLowerCase());
+if(!L[lang])lang=L.pt?'pt':Object.keys(L)[0];
+var theme=qs.get('theme')||ls('ndm-theme')||'light';
+function tr(ev,p){try{window.swTrack&&window.swTrack(ev,p||{});}catch(e){}}
+function langPath(Lg){var p=location.pathname.split('/').filter(Boolean);
+  if(p.length&&ORDER.indexOf(p[p.length-1])>=0)p.pop();
+  if(Lg!=='pt')p.push(Lg);
+  return '/'+(p.length?p.join('/')+'/':'');}
+function gPath(g,v){return '/'+g+'/'+(v==='lite'?'lite/':'')+(lang==='pt'?'':lang+'/')+'?utm_source=sos&utm_medium=hub'+(theme==='dark'?'&theme=dark':'');}
+function applyTheme(){document.documentElement.setAttribute('data-theme',theme==='dark'?'dark':'light');document.getElementById('themeBtn').textContent=theme==='dark'?'☾':'☀';}
+function mset(sel,v){var e=document.querySelector(sel);if(e&&v)e.setAttribute('content',v);}
+function apply(){
+  var t=L[lang];
+  document.documentElement.lang=lang==='pt'?'pt-PT':lang;
+  document.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(t[k]!==undefined)e.innerHTML=t[k];});
+  document.getElementById('langBtn').textContent=t.code;
+  document.getElementById('nextL').innerHTML=t.next.map(function(x,i){return '<li><i>'+NEXT[i]+'</i>'+x+'</li>';}).join('');
+  document.querySelectorAll('[data-g]').forEach(function(a){a.href=gPath(a.getAttribute('data-g'),a.getAttribute('data-v'));});
+  document.getElementById('hubLink').href='https://seedwave.pt/hub/?lang='+lang+'&theme='+theme;
+  document.getElementById('ajudaLink').href='/'+(lang==='pt'?'':lang+'/')+(theme==='dark'?'?theme=dark':'');
+  lsSet('ndm-lang',lang);
+  if(t.mt){document.title=t.mt;mset('meta[property="og:title"]',t.mt);}
+  if(t.md){mset('meta[name="description"]',t.md);mset('meta[property="og:description"]',t.md);}
+}
+var m=document.getElementById('langmenu');
+function paintMenu(){m.innerHTML=ORDER.filter(function(k){return L[k];}).map(function(k){
+  return '<button type="button" data-l="'+k+'"'+(k===lang?' class="cur"':'')+'>'+L[k].code+'  '+L[k].name+'</button>';}).join('');}
+document.getElementById('langBtn').onclick=function(e){e.stopPropagation();m.classList.toggle('on');};
+m.onclick=function(e){var b=e.target.closest('button');if(!b)return;var k=b.getAttribute('data-l');
+  if(window.NDM_LANG){lsSet('ndm-lang',k);location.href=langPath(k)+(theme==='dark'?'?theme=dark':'');return;}
+  lang=k;m.classList.remove('on');paintMenu();apply();};
+document.addEventListener('click',function(){m.classList.remove('on');});
+document.getElementById('themeBtn').onclick=function(){theme=theme==='dark'?'light':'dark';lsSet('ndm-theme',theme);applyTheme();apply();};
+document.querySelectorAll('[data-g]').forEach(function(a){a.addEventListener('click',function(){tr('sos_open',{g:a.getAttribute('data-g'),v:a.getAttribute('data-v')});});});
+document.querySelectorAll('a[href="tel:112"]').forEach(function(a){a.addEventListener('click',function(){tr('sos_112');});});
+function share(){var t=L[lang];var u=location.origin+langPath(lang)+'?utm_source=share&utm_medium=friend&utm_campaign=sos';
+  tr('sos_share');var b=this;
+  if(navigator.share){navigator.share({title:document.title,text:t.shareText,url:u}).catch(function(){});}
+  else{try{navigator.clipboard.writeText(t.shareText+' '+u);}catch(e){}b.textContent=t.copied;setTimeout(function(){b.textContent=t.share;},1600);}}
+document.getElementById('share').onclick=share;document.getElementById('share2').onclick=share;
+document.getElementById('yr').textContent=new Date().getFullYear();
+applyTheme();paintMenu();apply();tr('sos_view');
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('/sos/sw.js',{scope:'/sos/'}).catch(function(){});}
+})();
+</script>

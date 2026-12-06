@@ -952,6 +952,56 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/clic/lite/"/>
   </url>
   <url>
+    <loc>https://ajuda.seedwave.pt/sos/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/sos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ajuda.seedwave.pt/sos/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ajuda.seedwave.pt/sos/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ajuda.seedwave.pt/sos/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ajuda.seedwave.pt/sos/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/sos/"/>
+  </url>
+  <url>
+    <loc>https://ajuda.seedwave.pt/sos/en/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/sos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ajuda.seedwave.pt/sos/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ajuda.seedwave.pt/sos/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ajuda.seedwave.pt/sos/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ajuda.seedwave.pt/sos/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/sos/"/>
+  </url>
+  <url>
+    <loc>https://ajuda.seedwave.pt/sos/ru/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/sos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ajuda.seedwave.pt/sos/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ajuda.seedwave.pt/sos/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ajuda.seedwave.pt/sos/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ajuda.seedwave.pt/sos/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/sos/"/>
+  </url>
+  <url>
+    <loc>https://ajuda.seedwave.pt/sos/es/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/sos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ajuda.seedwave.pt/sos/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ajuda.seedwave.pt/sos/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ajuda.seedwave.pt/sos/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ajuda.seedwave.pt/sos/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/sos/"/>
+  </url>
+  <url>
+    <loc>https://ajuda.seedwave.pt/sos/de/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/sos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ajuda.seedwave.pt/sos/en/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://ajuda.seedwave.pt/sos/ru/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ajuda.seedwave.pt/sos/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ajuda.seedwave.pt/sos/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ajuda.seedwave.pt/sos/"/>
+  </url>
+  <url>
     <loc>https://ajuda.seedwave.pt/participar/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ajuda.seedwave.pt/participar/"/>
