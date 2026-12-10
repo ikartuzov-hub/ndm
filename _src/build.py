@@ -262,6 +262,9 @@ def watch_block(p, s):
     return s[:i] + (WATCH_HTML % {"door": w[0], "zone": w[1], "t": WATCH_T}) + s[i:]
 
 
+from doors import doors_block  # noqa: E402
+
+
 def read(p):
     return io.open(p, encoding="utf-8").read()
 
@@ -270,6 +273,7 @@ def write(p, s):
     os.makedirs(os.path.dirname(p) or ".", exist_ok=True)
     s = lis_bridge(p, s)
     s = watch_block(p, s)
+    s = doors_block(p, s)   # «Три двери» над подвалом — _src/doors.py (10.12.2026)
     io.open(p, "w", encoding="utf-8").write(s)
 
 
