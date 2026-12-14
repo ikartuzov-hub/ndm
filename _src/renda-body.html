@@ -28,6 +28,8 @@ h1{font-size:31px;margin:0 0 10px}
 .step p{margin:0;color:var(--ink-soft);font-size:16.5px}
 .step p b{color:var(--ink)}
 @media(max-width:380px){.step{grid-template-columns:92px 1fr}.step .pic{width:92px}}
+.upd{background:#fff4e0;border:1px solid #e8a33d;border-left:5px solid #d9822b;border-radius:14px;padding:12px 16px;margin:0 0 16px;font-size:15.5px;line-height:1.45;color:var(--ink)}
+[data-theme="dark"] .upd{background:#3a2a12;border-color:#a8691c}
 .box{background:var(--accent-soft);border-radius:20px;padding:16px 18px;margin:14px 0}
 .box h3{font-size:19px;margin:0 0 6px;color:var(--accent)}
 .box p{margin:0;font-size:16.5px}
@@ -119,6 +121,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
   <p class="lead" data-t="lead"></p>
   <p class="byline" data-t="byline"></p>
 </header>
+<div class="upd" role="note" data-t="upd"></div>
 
 <div class="calc" id="calc">
   <div class="roles"><button type="button" data-r="s" data-t="roleS"></button><button type="button" data-r="i" data-t="roleI"></button></div>

@@ -122,7 +122,7 @@ def jsonld(html, path, lang, ld):
             "@context": "https://schema.org", "@type": "Article",
             "headline": ld["h1"], "description": ld["desc"],
             "inLanguage": HTML_LANG[lang],
-            "datePublished": "2026-11-08", "dateModified": "2026-11-24",
+            "datePublished": "2026-11-08", "dateModified": "2026-12-14",
             "mainEntityOfPage": lurl, "url": lurl,
             "image": SITE + "/renda/og-image.png",
             "author": {"@type": "Person", "name": "Igor Kartuzov",

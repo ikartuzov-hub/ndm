@@ -3,6 +3,7 @@ mt:"Alquiler hasta 2.300 €: 10 % de impuesto en vez de 25 % — calculadora �
 md:"Desde 2026, en Portugal los alquileres de vivienda de hasta 2.300 € al mes tributan al 10 % en vez del 25 %. A veces bajar el alquiler le rinde más al propietario. Compruébelo en dos toques.",
 tag:"Alquiler de vivienda · IRS 10 %",
 h1:"Alquiler hasta 2.300 €: 10 % de impuesto en vez de 25 %",
+upd:"⚠️ <b>Actualizado el 14.12.2026</b> — En los Presupuestos del Estado 2027, el Parlamento portugués aprobó derogar el tipo del 10 % para alquileres de hasta 2 300 € (art. 45.º-C EBF) para rentas a partir del 1 de enero de 2027. La ley aún espera la promulgación y la publicación en el Diário da República. Para los contratos ya vigentes las interpretaciones difieren y la AT todavía no lo ha aclarado. Los cálculos de abajo valen para las rentas de 2026; actualizaremos cuando se publique la ley.",
 lead:"Desde 2026, en Portugal los ingresos por alquiler de vivienda <b>de hasta 2.300 € al mes</b> tributan al <b>10 %</b>. Por encima, el 25 % habitual. Por eso bajar el alquiler a veces compensa más que mantenerlo.",
 roleS:"🏠 Soy propietario",roleI:"🔑 Soy inquilino",
 priceL:"Alquiler mensual",
