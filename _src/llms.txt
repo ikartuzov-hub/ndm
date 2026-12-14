@@ -2,6 +2,8 @@
 
 > Free step-by-step guides to public services in Madeira and Portugal, written by people who went through each process themselves (Igor Kartuzov, SeedWave). Every guide is available in Portuguese, English, Russian, Spanish and German. Sample forms use made-up data; deadlines, screens and wording come from real applications.
 
+About the publisher: SeedWave — Igor Kartuzov's studio in Funchal, Madeira: free guides to deadlines, subsidies and public services in Portugal, and AI assistants for small businesses, in 5 languages. Hub: https://seedwave.pt/hub/
+
 Language versions: the Portuguese page is at the path itself (e.g. /cesd/); other languages add /en/, /ru/, /es/, /de/ (e.g. /cesd/en/).
 
 ## Guides

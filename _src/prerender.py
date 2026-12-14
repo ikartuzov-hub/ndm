@@ -278,6 +278,9 @@ async def main():
     }, ensure_ascii=False, indent=2) + "\n")
 
     print("пререндер: %d адресов (%d страниц × %d языков)" % (len(made), len(PAGES), len(LANGS)))
+    # карточка сущности в подвале, noindex лайт-версий, честный lastmod — см. _src/seo_post.py
+    import subprocess, sys
+    subprocess.run([sys.executable, "_src/seo_post.py"], check=True)
 
 
 asyncio.run(main())
