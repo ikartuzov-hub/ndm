@@ -125,7 +125,7 @@ footer a{text-decoration:underline;text-decoration-color:var(--accent);text-unde
   <p data-t="lead" style="color:var(--ink-soft);font-size:16px;margin:0"></p>
   <p class="byline" data-t="byline"></p>
   <a class="cta" href="#route" data-t="cta"></a>
-  <a class="cta ghost" href="lite/" id="liteLink" data-t="liteCta"></a>
+  <a class="cta ghost" href="/cesd/lite/" id="liteLink" data-t="liteCta"></a>
 </header>
 
 <h2 id="short" data-t="qaT"></h2>
@@ -325,6 +325,7 @@ function apply(){
     a.href=langHref(a.getAttribute('data-h'));});
   var nl=document.getElementById('namLink');if(nl)nl.href='https://nam.seedwave.pt/?lang='+lang+'&theme='+(theme==='dark'?'night':'light');
   var fm=document.getElementById('fbMail');if(fm)fm.href='https://ajuda.seedwave.pt/participar/'+(lang==='pt'?'':lang+'/')+'?t=exp&from=cesd';
+  var ll=document.getElementById('liteLink');if(ll)ll.href='/cesd/lite/'+(lang==='pt'?'':lang+'/');
   lsSet('ndm-lang',lang);
   setMeta(t);
 }

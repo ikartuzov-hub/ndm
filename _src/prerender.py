@@ -201,6 +201,9 @@ def depth_fix(html, path, lang):
         return html
     html = html.replace('href="../', 'href="../../').replace('src="../', 'src="../../')
     html = re.sub(r'(<img[^>]*\ssrc=")(?!\.\.?/|/|https?:|data:)', r'\1../', html)
+    # 15.12.2026: простые относительные пути в <link>/<a> (icon.svg, lite/) тоже на уровень выше;
+    # JS-строки вида "' + URL + '" не трогаются — начинаются с кавычки
+    html = re.sub(r'(<(?:link|a)\s[^>]*\shref=")(?=[A-Za-z0-9_])(?!https?:|mailto:|tel:|javascript:|data:)', r'\1../', html)
     return html
 
 
